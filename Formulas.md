@@ -25,3 +25,9 @@ Default sane transmission efficiency is 70% (0.7).
 motorTorque = engineTorque * currentGearRatio * 
                      differentialRatio * transmissionEfficiency
 ```
+
+# Drive Force
+
+```
+driveForce = motorTorque / wheelRadius
+```
