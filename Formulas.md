@@ -29,5 +29,19 @@ motorTorque = engineTorque * currentGearRatio *
 # Drive Force
 
 ```
-driveForce = motorTorque / wheelRadius
+driveForceVector = -unitVector * (motorTorque / wheelRadiusInMeters)
+```
+
+# Traction Force
+
+## Current RPM of Wheel
+
+```
+wheelRPM = (angularVelocity * 60) / (2 * pi)
+```
+
+## Current RPM of Engine
+
+```
+
 ```
