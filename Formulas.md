@@ -58,14 +58,14 @@ driveForceVector = -unitVector * (motorTorque / wheelRadiusInMeters)
 
 # Traction Force
 
-## Current RPM of Wheel
+## Current RPM of Drive Wheel
 
 ```
-wheelRPM = (angularVelocity * 60) / (2 * pi)
+driveWheelRPM = (angularVelocity * 60) / (2 * pi)
 ```
 
 ## Current RPM of Engine
 
 ```
-
+engineRPM = driveWheelRPM * currentGearRatio * differentialRatio
 ```
