@@ -8,6 +8,8 @@
 
 ## Engine Torque
 
+Ensure that the currentRPM is in the torqueCurve before evaluating.
+
 ```
 maxEngineTorque = torqueCurve.evaluate(currentRPM)
 engineTorque = maxEngineTorque * Mathf.ABS(throttle)
@@ -56,15 +58,13 @@ finalBrakingTorque = brakingTorque + engineBrakingTorque
 driveForceVector = -unitVector * (motorTorque / wheelRadiusInMeters)
 ```
 
-# Traction Force
-
-## Current RPM of Drive Wheel
+# Current RPM of Drive Wheel
 
 ```
 driveWheelRPM = (angularVelocity * 60) / (2 * pi)
 ```
 
-## Current RPM of Engine
+# Current RPM of Engine
 
 ```
 engineRPM = driveWheelRPM * currentGearRatio * differentialRatio
