@@ -2,10 +2,10 @@
 `VFLong = VFTraction + VFDrag + VFRollingResistance`
 
 # Torque
+`torque = torqueCurve.evaluate(RPM)`
 
+## Engine Torque
 ```
-torque = torqueCurve.evaluate(RPM)
-
 maxEngineTorque = torqueCurve.evaluate(currentRPM)
 engineTorque = maxEngineTorque * Mathf.ABS(throttle)
 ```
