@@ -1,10 +1,11 @@
 # Longitudinal Forces
-VFLong = VFTraction + VFDrag + VFRollingResistance
+`VFLong = VFTraction + VFDrag + VFRollingResistance`
 
 # Torque
 
-Torque = TorqueCurve.evaluate(RPM)
+```
+torque = torqueCurve.evaluate(RPM)
 
-MaxEngineTorque = TorqueCurve.Evaluate(CurrentRPM)
-EngineTorque = MaxEngineTorque * Mathf.ABS(Throttle)
-
+maxEngineTorque = torqueCurve.evaluate(currentRPM)
+engineTorque = maxEngineTorque * Mathf.ABS(throttle)
+```
